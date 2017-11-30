@@ -1,4 +1,4 @@
-This repository is meant to store the projects I have worked on and completed in CS550. The organization is not really conventional (at all), but that's partially because I don't know what I'm doing when it comes to GitHub, partially because all of these projects are complete, and partially because I work alone and don't really need to worry about standard conventions as of right now. 
+This repository is meant to store the projects I have worked on and completed in CS550. The organization is not really conventional (at all), but that's partially because I don't know what I'm doing when it comes to GitHub, partially because all of these projects are complete, and partially because no one really cares if it's not 'standard convention' as of right now. 
 
 # **Projects**
 ## War
